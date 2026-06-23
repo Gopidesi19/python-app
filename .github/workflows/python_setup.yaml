@@ -1,0 +1,24 @@
+name: python setup
+
+on:
+ push:
+  branches:
+    - main
+jobs:
+  python-setup:
+   runs-on: ubuntu-latest
+   steps:
+     - name: python-setup
+       uses: actions/python-setup@v4
+       with:
+         python-version: '3.9'
+     - name: Dependency installation
+       run: pip install pytest flake8
+     - name: Python version verification 
+       run: python --version
+     - name: Flake8 check
+       run: flake8 --version
+     - name: Pytest check
+       run: pytest --version
+      
+   
