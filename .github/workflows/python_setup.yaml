@@ -9,7 +9,7 @@ jobs:
    runs-on: ubuntu-latest
    steps:
      - name: python-setup
-       uses: actions/python-setup@v4
+       uses: actions/setup-python@v4
        with:
          python-version: '3.9'
      - name: Dependency installation
